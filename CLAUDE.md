@@ -12,5 +12,5 @@ Reels animados em 3D (codigo), em portugues do Brasil: curiosidades e prevencao 
 - Conferir: `node scripts/quadros.mjs 01 1.5 20.9 ...` e `bash scripts/folha.sh saida.jpg 4x3`
 - Renderizar: `npx remotion render src/index.tsx Reel01 out/reel01.mp4 --gl=angle --concurrency=6 --crf=17` (cerca de 1 min); audio final em -14 LUFS
 - Rotulos nunca na faixa da legenda (y 1290 a 1580). Titulo no topo, palavra forte em amarelo.
-- Roteiro 01 aprovado em 18/12/2026. Cada video pronto precisa do OK do usuario antes de ir para a fila na nuvem.
+- Roteiro e video 01 aprovados em 18/12/2026 (na fila, lote01). Cada video pronto precisa do OK do usuario antes de ir para a fila na nuvem.
 - Foto e textos do perfil: `identidade/`
