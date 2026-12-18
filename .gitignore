@@ -1,0 +1,11 @@
+.env
+.env.*
+postagem/fila/
+postagem/envio/
+*.tmp
+node_modules/
+out/
+__pycache__/
+*.mp3
+*.wav
+roteiro_*.txt
