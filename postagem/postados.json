@@ -1,1 +1,7 @@
-{}
+{
+ "lote01/01-correia-dentada": {
+  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
+  "status": "falhou",
+  "tentativas": 1
+ }
+}
