@@ -1,7 +1,9 @@
 {
  "lote01/01-correia-dentada": {
-  "erro": "upload do vídeo falhou: HTTP 400: None (code None, subcode None)",
-  "status": "falhou",
-  "tentativas": 1
+  "status": "publicado",
+  "tentativas": 1,
+  "media_id": "18104081270540540",
+  "link": "https://www.instagram.com/reel/DhF7U-Eq27K/",
+  "publicado_em": "2026-12-18T11:06:23"
  }
 }

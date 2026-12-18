@@ -1,2 +1,3 @@
 [2026-12-18 11:01:45] lote01/01-correia-dentada: enviando vídeo...
 [2026-12-18 11:02:27] lote01/01-correia-dentada: FALHOU (upload do vídeo falhou: HTTP 400: None (code None, subcode None)). Fica no topo da fila para o próximo horário.
+[2026-12-18 11:06:23] lote01/01-correia-dentada: PUBLICADO https://www.instagram.com/reel/DhF7U-Eq27K/

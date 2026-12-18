@@ -164,6 +164,8 @@ def preparar(chave, mp4, capa):
 def erro_api(r):
     try:
         e = r.json().get("error", {})
+        if not e:  # o rupload responde em outro formato (debug_info)
+            return f"HTTP {r.status_code}: {r.text[:400]}"
         return f"HTTP {r.status_code}: {e.get('message')} (code {e.get('code')}, subcode {e.get('error_subcode')})"
     except Exception:
         return f"HTTP {r.status_code}: {r.text[:300]}"
@@ -199,6 +201,12 @@ class Api:
         if not r.ok:
             raise RuntimeError("upload do vídeo falhou: " + erro_api(r))
         return resp["id"]
+
+    def criar_container_link(self, url, legenda, thumb_ms):
+        """O Instagram busca o vídeo no Release público (o rupload recusa alguns vídeos com ProcessingFailedError)."""
+        extra = {"thumb_offset": str(thumb_ms)} if thumb_ms else {}
+        return self.post(f"{self.ig}/media", media_type="REELS", video_url=url, caption=legenda,
+                         share_to_feed="true", **extra)["id"]
 
     def esperar(self, container, limite_s=900):
         inicio = time.time()
@@ -344,8 +352,13 @@ def postar():
         container = item.get("container")
         if not container or time.time() - item.get("container_em", 0) > 20 * 3600:
             log(f"{chave}: enviando vídeo...")
-            arq, thumb = preparar(chave, mp4, capa)
-            container = api.criar_container(arq, legenda, thumb)
+            repo = os.environ.get("GITHUB_REPOSITORY")
+            if NUVEM and repo:
+                url = f"https://github.com/{repo}/releases/download/{chave.split('/')[0]}/{mp4.name}"
+                container = api.criar_container_link(url, legenda, ler_json(MANIFESTO)[chave].get("thumb_ms"))
+            else:
+                arq, thumb = preparar(chave, mp4, capa)
+                container = api.criar_container(arq, legenda, thumb)
             item.update(status="enviado", container=container, container_em=time.time())
             reg[chave] = item
             salvar_json(REGISTRO, reg)
@@ -358,6 +371,7 @@ def postar():
         salvar_json(REGISTRO, reg)
         log(f"{chave}: PUBLICADO {item['link']}")
     except Exception as e:  # noqa: BLE001
+        item.pop("container", None)  # container recusado não serve para a próxima tentativa
         item.update(status="falhou", erro=str(e)[:500], tentativas=item.get("tentativas", 0) + 1)
         reg[chave] = item
         salvar_json(REGISTRO, reg)
