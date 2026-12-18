@@ -1,9 +1,17 @@
 {
  "lote01/01-correia-dentada": {
-  "status": "publicado",
-  "tentativas": 1,
-  "media_id": "18104081270540540",
   "link": "https://www.instagram.com/reel/DhF7U-Eq27K/",
-  "publicado_em": "2026-12-18T11:06:23"
+  "media_id": "18104081270540540",
+  "publicado_em": "2026-12-18T11:06:23",
+  "status": "publicado",
+  "tentativas": 1
+ },
+ "lote02/01-mola-cortada": {
+  "container": "18204356452390689",
+  "container_em": 1797605960.755573,
+  "link": "https://www.instagram.com/reel/DhGBj34vqrb/",
+  "media_id": "17918022636664607",
+  "publicado_em": "2026-12-18T12:00:33",
+  "status": "publicado"
  }
 }
