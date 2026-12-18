@@ -1,0 +1,399 @@
+@mola-cortada|CORTOU A MOLA|OLHA O RESULTADO|Mola cortada fica dura, pode sair do lugar e acaba com o amortecedor. Rebaixar exige peça certa e regularização no documento.|rebaixado suspensao
+carro baixo=1 pula=1 cor=laranja > > Se você cortar a mola pra rebaixar o carro, não vai ter um carro esportivo. Vai ter um carro pulando.
+suspensao tipo=normal > MOLA ORIGINAL > A mola original trabalha sempre pressionada, encaixada no prato.
+suspensao tipo=cortada > MOLA CORTADA > Cortou, ela fica curta, dura e pode até sair do lugar.
+suspensao tipo=cortada bate=1 > BATENDO SECO > Aí o amortecedor chega no fim do curso e bate seco em todo buraco.
+suspensao tipo=rosca > JEITO CERTO > O jeito certo é mola e amortecedor feitos pra trabalhar juntos.
+carro baixo=1 cor=laranja > DOCUMENTO EM DIA > E depois, regularizar a mudança no documento.
+final > > Manda pra aquele amigo que tá com a serra na mão.
+@quatro-tempos|OS 4 TEMPOS|DO MOTOR|Admissão, compressão, combustão e escape: é assim que o motor transforma combustível em movimento.|motor comofunciona
+cilindro fase=ciclo > > Isso acontece dentro do seu motor dezenas de vezes por segundo.
+cilindro fase=admissao > 1. ADMISSÃO > Primeiro tempo. A válvula abre, o pistão desce e puxa ar com combustível.
+cilindro fase=compressao > 2. COMPRESSÃO > Segundo. Tudo fecha, e o pistão sobe esmagando a mistura.
+cilindro fase=explosao > 3. COMBUSTÃO > Terceiro. A vela solta a faísca, a mistura queima e empurra o pistão com força.
+cilindro fase=escape > 4. ESCAPE > Quarto. A outra válvula abre e o pistão expulsa a fumaça.
+motores n=4 > 25 VEZES POR SEGUNDO > A três mil giros, cada cilindro repete isso vinte e cinco vezes por segundo.
+final > > Segue o Explicando Seu Carro e entenda o que você dirige.
+@carro-no-sol|CARRO NO SOL|O ERRO DO AR|Primeiro expulse o ar quente, depois feche os vidros e use a recirculação.|arcondicionado calor
+cabine quente=1 > > Entrou no carro fervendo e já ligou o ar no máximo? Você tá fazendo do jeito mais lento.
+cabine quente=1 > AR QUENTE PRESO > O carro no sol vira uma estufa. O ar de dentro fica bem mais quente que o da rua.
+cabine quente=1 vidro=1 > 1. ABRA OS VIDROS > Primeiro, abre os vidros e deixa esse calor sair.
+carro cor=branco vidro=1 > 2. ANDE UM POUCO > Anda um pouquinho com o ar ligado e os vidros abertos.
+cabine frio=1 > 3. FECHE E RECIRCULE > Depois fecha tudo e aperta o botão de recirculação. Ele gela o ar que já tá frio.
+final > > Testa hoje e me conta se gelou mais rápido.
+@pe-na-embreagem|PÉ NA EMBREAGEM|TÁ QUEIMANDO|Descansar o pé no pedal alivia a pressão sobre o disco, gera atrito e desgaste antes da hora.|embreagem cambiomanual
+embreagem aperta=0.5 calor=1 > > Você descansa o pé no pedal da embreagem? Olha o que acontece lá dentro.
+embreagem aperta=0 > PEDAL SOLTO > Com o pedal solto, o platô aperta o disco contra o volante do motor. Gira tudo junto.
+embreagem aperta=1 > PEDAL NO FUNDO > Pisou até o fim, o disco fica livre e você troca a marcha.
+embreagem aperta=0.5 calor=1 > PÉ DESCANSANDO > Mas com o pé só encostado, ele pode ficar no meio do caminho, patinando.
+embreagem aperta=0.5 calor=1 gasto=1 > DISCO GASTO > Patinar é atrito. Atrito é calor. E calor come o disco.
+carro cor=azul > PÉ FORA DO PEDAL > Trocou a marcha, tira o pé e deixa do lado.
+final > > Marca quem dirige com o pé ali.
+@rebaixado-lombada|REBAIXADO|NA LOMBADA|Batente, curso do amortecedor e altura: é isso que decide se o carro passa ou raspa.|rebaixado lombada
+carro baixo=1 lombada=1 cor=preto > > Por que o carro rebaixado bate tão forte na lombada?
+suspensao tipo=normal lombada=1 > CURSO NORMAL > No carro original, a roda sobe e a suspensão tem espaço pra absorver.
+suspensao tipo=baixa lombada=1 bate=1 > QUASE SEM CURSO > No rebaixado, esse espaço é bem menor. O curso acaba rápido.
+suspensao tipo=baixa bate=1 > O BATENTE > Aí entra o batente, essa peça macia que segura a última pancada.
+suspensao tipo=baixa bate=1 forte=1 > SEM BATENTE > Sem batente, é metal no metal. E a pancada vai pro carro inteiro.
+carro baixo=1 lombada=1 cor=preto lento=1 > DEVAGAR > Batente bom e bem devagar. Não tem outro segredo.
+final > > Qual foi a pior lombada que você já pegou?
+@luz-do-oleo|LUZ DO ÓLEO|PARE AGORA|A luz vermelha do óleo indica falta de pressão. Desligue o motor com segurança e chame ajuda.|oleo painel
+painel luz=oleo > > Essa luz vermelha acendeu? Não espera chegar em casa.
+oleo nivel=1 > O ÓLEO PROTEGE > O óleo forma uma camada fina entre as peças do motor. Elas quase não se encostam.
+oleo nivel=0.2 > SEM PRESSÃO > A luz avisa que a pressão caiu. O óleo pode não estar chegando lá em cima.
+cilindro fase=ciclo alerta=1 > METAL COM METAL > Sem ele, é metal raspando em metal. Em pouco tempo o motor pode travar.
+carro para=1 cor=vermelho > PARE E DESLIGUE > Para num lugar seguro, desliga o motor e confere o nível.
+mecanico > CHAME AJUDA > Mesmo com óleo no nível, não roda. Chama o guincho.
+final > > Salva esse vídeo. Um dia ele pode salvar seu motor.
+@turbo|COMO O TURBO|DÁ FORÇA|O turbo aproveita os gases do escape para empurrar mais ar para dentro do motor.|turbo motor
+turbo > > O turbo faz força com uma coisa que o motor ia jogar fora.
+turbo foco=quente > GÁS DO ESCAPE > O gás quente que sai do motor passa por essa turbina e faz ela girar.
+turbo foco=eixo > +100 MIL GIROS > O eixo pode passar de cem mil giros por minuto.
+turbo foco=frio > EMPURRA O AR > Do outro lado, outra roda suga ar e empurra pra dentro do motor.
+cilindro fase=explosao forte=1 > MAIS AR, MAIS FORÇA > Mais ar, mais combustível, explosão mais forte.
+oleo nivel=1 > ÓLEO EM DIA > Só que esse eixo trabalha apoiado no óleo. Óleo velho é o fim do turbo.
+final > > Carro turbo ou aspirado? Comenta aí.
+@frear-60-80|60 OU 80?|OLHA A FRENAGEM|A distância de frenagem cresce com o quadrado da velocidade: de 60 para 80 ela aumenta cerca de 78%.|freio seguranca
+distancia fase=corre la=60_KM/H lb=80_KM/H > > Dois carros iguais freiam juntos. Um a sessenta, outro a oitenta. Quanto muda?
+distancia fase=freia la=60_KM/H lb=80_KM/H > 60 x 80 KM/H > Parece pouca diferença. São só vinte por hora a mais.
+distancia fase=parou la=60_KM/H lb=80_KM/H > QUASE 80% A MAIS > Mas o de oitenta precisa de quase oitenta por cento mais espaço pra parar.
+compara a=0.56 b=1 la=60_KM/H lb=80_KM/H > ESPAÇO PARA FREAR > Porque a energia cresce com a velocidade ao quadrado.
+freio aperta=1 calor=1 > O FREIO SOFRE > E tudo isso vira calor no freio.
+carro chuva=1 cor=branco > NA CHUVA, PIOR > No molhado, a distância aumenta ainda mais.
+final > > Manda pra quem dirige colado no carro da frente.
+@pipoco|PIPOCO NO ESCAPE|O QUE ESTRAGA|O estalo é combustível queimando no escapamento. O calor pode derreter o catalisador.|escapamento pipoco
+carro pipoco=1 cor=amarelo > > Esse pipoco parece bonito. Mas olha o que ele faz por dentro.
+escape fogo=1 > QUEIMA FORA DO LUGAR > O estalo é combustível queimando no escapamento, e não dentro do motor.
+catalisador estado=bom > O CATALISADOR > No caminho tem o catalisador, uma colmeia que limpa os gases.
+catalisador estado=derrete > ELE DERRETE > Com fogo passando ali toda hora, ela superaquece e pode derreter.
+catalisador estado=entope > SAÍDA ENTUPIDA > Entupiu, o motor não respira. O carro perde força e bebe mais.
+moedas > CARO DE TROCAR > O barulho dura um segundo. A conta dura meses.
+final > > Você curte o pipoco ou acha feio? Comenta.
+@pneu-murcho|PNEU MURCHO|PERIGO INVISÍVEL|Calibre com os pneus frios e siga a pressão do manual ou da etiqueta do carro.|pneu calibragem
+pneu pressao=0.35 > > Seu pneu pode estar murcho e você nem percebeu olhando.
+pneu pressao=0.35 > POUCO AR > Com pouco ar, ele apoia nas bordas e dobra a cada volta.
+pneu pressao=0.35 calor=1 > ESQUENTA > Dobrar esquenta a borracha. Em viagem, ele pode até estourar.
+pneu pressao=1.5 > AR DEMAIS > Com ar demais, apoia só no meio. Gasta no centro e agarra menos.
+pneu pressao=1 > PRESSÃO CERTA > Na pressão certa, a banda inteira toca o chão.
+carro cor=azul para=1 > PNEU FRIO > Calibra com o pneu frio, na medida do manual. E não esquece o estepe.
+final > > Faz quanto tempo que você não calibra?
+@agua-ou-aditivo|ÁGUA OU ADITIVO?|VEJA POR DENTRO|Use o aditivo indicado no manual, na proporção certa. Nunca abra o sistema quente.|radiador arrefecimento
+radiador liquido=agua > > Colocar só água no radiador parece economia. Olha por dentro.
+radiador liquido=aditivo > TIRA O CALOR > Esse líquido passa pelo motor, pega o calor e esfria no radiador.
+radiador liquido=ferrugem > SÓ ÁGUA > Água pura enferruja as peças por dentro e deixa sujeira nos canais.
+radiador liquido=ferrugem quente=1 > ESQUENTA > Canal sujo, o líquido não passa direito. E o motor esquenta.
+radiador liquido=aditivo > COM ADITIVO > O aditivo protege contra ferrugem e faz a água ferver mais tarde.
+moedas > BARATO QUE SAI CARO > Use o tipo certo, na mistura que o manual manda.
+final > > Salva pra lembrar na próxima revisão.
+@fixa-rosca-ar|FIXA, ROSCA OU AR|QUAL ESCOLHER?|Três jeitos de rebaixar com peça própria. Toda alteração precisa ser regularizada.|rebaixado suspensaoaar
+carro baixo=1 cor=roxo > > Vai rebaixar e não sabe se monta fixa, rosca ou ar?
+suspensao tipo=baixa > FIXA > Fixa. Mola e amortecedor mais curtos. Simples, mas a altura é sempre a mesma.
+suspensao tipo=rosca regula=1 > ROSCA > Rosca. Você gira o anel e escolhe a altura. Precisa limpar, senão trava.
+suspensao tipo=ar regula=1 > AR > Ar. No lugar da mola, uma bolsa que enche e esvazia no botão. É a mais cara.
+carro baixo=1 sobe=1 cor=roxo > SOBE E DESCE > Sobe pra passar na lombada, desce pra parar no encontro.
+mecanico > REGULARIZE > Qualquer uma precisa de boa instalação e documento regularizado.
+final > > Fixa, rosca ou ar? Comenta a sua.
+@banguela|DESCER NA BANGUELA|NÃO ECONOMIZA|Na descida engrenado, a injeção eletrônica corta o combustível e o motor ajuda a frear. Banguela na descida é infração.|dicas serra
+ladeira desce=1 cor=verde > > Você desce a serra em ponto morto pra economizar? Você gasta mais e freia menos.
+cilindro fase=ciclo > NA BANGUELA > Em ponto morto, o motor precisa de combustível pra não apagar.
+cilindro fase=ciclo semgas=1 > ENGRENADO > Com a marcha engatada e o pé fora do acelerador, a injeção corta o combustível.
+cambio marcha=1 > FREIO MOTOR > E o próprio motor segura o carro.
+freio aperta=1 calor=1 > SÓ NO FREIO > Na banguela, quem segura tudo é o freio. Ele ferve e pode falhar.
+ladeira desce=1 cor=verde > MARCHA ENGATADA > Desce engrenado, em marcha reduzida. E banguela em descida ainda dá multa.
+final > > Manda pra quem jura que banguela economiza.
+@aquaplanagem|AQUAPLANAGEM|O CARRO FLUTUA|Pneu bom, calibragem em dia e velocidade menor reduzem o risco na chuva.|chuva pneu
+carro chuva=1 cor=vermelho escorrega=1 > > Na chuva, seu carro pode parar de tocar o chão.
+pneu agua=0.4 sulco=1 > O SULCO ESCOA > O sulco do pneu serve pra isso, jogar a água pra fora.
+pneu agua=0.4 sulco=0 > PNEU CARECA > Pneu careca não tem por onde escoar. A água entra embaixo.
+pneu agua=0.4 sulco=0 flutua=1 > PERDEU O CONTATO > O pneu sobe na água. O volante fica leve e o freio não responde.
+direcao reto=1 > SEGURE RETO > Aconteceu? Tira o pé do acelerador, segura o volante reto e não pisa forte no freio.
+carro chuva=1 lento=1 cor=vermelho > MAIS DEVAGAR > E antes de tudo, choveu, diminui.
+final > > Compartilha. Essa dica pode salvar alguém.
+@diferencial|POR QUE O CARRO|FAZ CURVA?|O diferencial deixa as rodas girarem em velocidades diferentes nas curvas.|diferencial comofunciona
+curva > > Na curva, as rodas do seu carro não giram na mesma velocidade.
+curva rastro=1 > CAMINHOS DIFERENTES > A roda de fora faz um caminho maior que a de dentro.
+curva rastro=1 trava=1 > SE FOSSEM PRESAS > Se as duas fossem presas no mesmo eixo, uma delas ia arrastar.
+diferencial modo=curva > O DIFERENCIAL > Quem resolve é essa peça, o diferencial.
+diferencial modo=curva > CADA RODA NO SEU RITMO > As engrenagens do meio deixam uma roda girar mais que a outra.
+diferencial modo=reta > NA RETA > Na reta, elas param de girar entre si e as duas rodas andam juntas.
+final > > Você sabia dessa? Segue pra ver mais peças por dentro.
+@enchente|CARRO NA ENCHENTE|NÃO LIGUE|Se o motor apagou na água, não tente religar: a água pode entortar a biela.|enchente chuva
+enchente > > O carro apagou na enchente? Nunca tente ligar de novo.
+enchente entra=1 > ÁGUA NA ENTRADA DE AR > O motor respira por uma entrada na frente. Se a água chega ali, ele engole.
+cilindro fase=compressao agua=1 > ÁGUA NÃO COMPRIME > Ar se comprime. Água, não. O pistão sobe e bate numa parede.
+cilindro fase=compressao agua=1 alerta=1 > CALÇO HIDRÁULICO > A biela pode entortar na hora. O nome disso é calço hidráulico.
+mecanico > SÓ COM GUINCHO > Apagou, deixa desligado, sai em segurança e chama o guincho.
+enchente > NÃO ARRISQUE > E se a água tá alta, não entra. Ela também arrasta o carro.
+final > > Manda pra quem mora onde alaga.
+@corte-de-giro|CORTE DE GIRO|PARADO|Acelerar no limite sem carga força bielas, válvulas e aquece o escapamento.|motor somautomotivo
+carro para=1 pipoco=1 cor=preto > > Cortar giro parado chama atenção. Mas o motor paga caro.
+painel giro=1 > NO LIMITE > O corte existe pra proteger. Ele é o limite, não o lugar de ficar.
+cilindro fase=ciclo rapido=1 > PISTÃO NO TALO > Lá em cima, o pistão para e volta mais de duzentas vezes por segundo.
+cilindro fase=ciclo rapido=1 alerta=1 > FORÇA NA BIELA > Cada volta puxa a biela com muita força. Qualquer folga vira quebra.
+catalisador estado=derrete > ESCAPE FERVENDO > E o escapamento esquenta demais, com o carro sem vento pra esfriar.
+moedas > A CONTA CHEGA > Dez segundos de barulho podem custar um motor.
+final > > Marca o amigo que adora cortar giro.
+@na-reserva|ANDAR NA RESERVA|O QUE ESTRAGA|O combustível ajuda a resfriar a bomba. Rodar sempre no fim do tanque encurta a vida dela.|combustivel reserva
+painel luz=combustivel > > Você vive andando na reserva? Tem uma peça sofrendo no fundo do tanque.
+tanque nivel=0.8 > A BOMBA > Essa é a bomba. Ela fica mergulhada e manda combustível pro motor.
+tanque nivel=0.8 > O COMBUSTÍVEL ESFRIA > O próprio combustível ajuda a esfriar ela.
+tanque nivel=0.12 quente=1 > QUASE VAZIO > Com o tanque quase vazio, ela esquenta e pode puxar ar.
+tanque nivel=0.12 sujeira=1 > SUJEIRA DO FUNDO > E a sujeira do fundo fica mais perto do filtro.
+tanque nivel=0.35 > ABASTEÇA ANTES > Tenta abastecer quando chegar em um quarto do tanque.
+final > > Confessa. Sua luz tá acesa agora?
+@roda-cambada|RODA CAMBADA|VALE A PENA?|Cambagem exagerada reduz a área de contato e gasta o pneu por dentro.|cambagem rebaixado
+carro baixo=1 cambagem=1 cor=azul frente=1 > > Essa roda deitada fica bonita na foto. Mas olha o pneu.
+pneu pressao=1 > RODA NORMAL > Com a roda em pé, o pneu apoia inteiro no chão.
+pneu pressao=1 cambagem=1 > SÓ A BORDA > Cambou demais, só a borda de dentro encosta.
+pneu pressao=1 cambagem=1 gasto=1 > GASTA POR DENTRO > Ela gasta rápido, e num lugar que você não vê olhando de fora.
+distancia fase=parou la=NORMAL lb=CAMBADA > FREIA PIOR > Com menos borracha no chão, o carro precisa de mais espaço pra parar.
+mecanico > ALINHAMENTO > Um pouco de cambagem é normal. O certo é ficar na medida do carro.
+final > > Estilo ou segurança? Quero ver sua resposta.
+@radiador-quente|NÃO ABRA|RADIADOR QUENTE|O sistema trabalha sob pressão. Espere esfriar por completo antes de abrir a tampa.|superaquecimento radiador
+radiador liquido=aditivo quente=1 tampa=1 > > O motor ferveu e você quer abrir a tampa? Para. Isso pode te queimar feio.
+radiador liquido=aditivo quente=1 > SOB PRESSÃO > Lá dentro o líquido pode passar dos cem graus, e fica preso, sob pressão.
+radiador liquido=aditivo quente=1 tampa=1 > VIRA UM JATO > Abriu, a pressão some e ele vira vapor na hora. Sai um jato fervendo.
+painel luz=temp > PONTEIRO SUBIU > Viu a temperatura subir? Para em lugar seguro e desliga.
+carro para=1 fumaca=1 cor=branco > ESPERE ESFRIAR > Espera o motor esfriar por completo. Só depois olha o nível.
+mecanico > ACHE O VAZAMENTO > Se baixou, vazou por algum lugar. Leva pra ver.
+final > > Conta pra quem dirige aí na sua casa.
+@freio-por-dentro|COMO O FREIO|PARA O CARRO|O freio transforma movimento em calor. Por isso pastilha, disco e fluido precisam estar em dia.|freio comofunciona
+freio aperta=0 > > Uma tonelada de carro para por causa de duas peças pequenas.
+freio aperta=1 > AS PASTILHAS > Você pisa, o fluido empurra o pistão, e as pastilhas apertam o disco.
+freio aperta=1 calor=1 > MOVIMENTO VIRA CALOR > O disco agarra, e o movimento vira calor.
+freio aperta=1 calor=1 vapor=1 > FLUIDO VELHO > Fluido velho tem água dentro. Se ferver, o pedal afunda.
+freio aperta=1 gasto=1 faisca=1 > PASTILHA NO FIM > E pastilha no fim é ferro raspando no disco.
+mecanico > CONFIRA SEMPRE > Olha a pastilha a cada revisão e troca o fluido no prazo do manual.
+final > > Salva e confere na próxima revisão.
+@embreagem-na-subida|NA SUBIDA|SÓ NA EMBREAGEM?|Use o freio de mão ou o pedal de freio para segurar o carro na ladeira.|embreagem ladeira
+ladeira cor=vermelho treme=1 > > Você segura o carro na subida só na embreagem? Ela tá queimando.
+embreagem aperta=0.5 calor=1 > PATINANDO > O motor gira, a roda tá parada. Quem se esfrega no meio é o disco.
+embreagem aperta=0.5 calor=1 gasto=1 > CHEIRO DE QUEIMADO > Aquele cheiro é o disco queimando de verdade.
+ladeira cor=vermelho freiomao=1 > FREIO DE MÃO > Na subida, segura no freio. Se precisar, usa o de mão.
+embreagem aperta=0.2 > SOLTE AOS POUCOS > Solta a embreagem até o carro querer ir, e aí libera o freio.
+ladeira cor=vermelho sobe=1 > SUBIU LIMPO > Saiu sem voltar e sem queimar nada.
+final > > Quem tá aprendendo a dirigir precisa ver isso.
+@tres-cilindros|MOTOR 3 CILINDROS|POR QUE VIBRA?|Com número ímpar de cilindros as forças não se cancelam por completo; coxins e contrapesos compensam.|motor3cilindros motor
+motores n=3 > > Por que o motor de três cilindros treme mais que o de quatro?
+motores n=4 > 4 CILINDROS > No de quatro, dois sobem enquanto dois descem. Um equilibra o outro.
+motores n=3 > 3 CILINDROS > No de três, não tem par. Sobra um balanço de uma ponta pra outra.
+motores n=3 contrapeso=1 > CONTRAPESO > As fábricas compensam com contrapesos e coxins, que são os calços de borracha.
+motores n=3 contrapeso=1 > MAIS LEVE > Em troca, ele tem menos peças raspando, é mais leve e costuma beber menos.
+mecanico > TREMEU DEMAIS? > Vibrar um pouco é normal. Aumentou de repente, pode ser coxim ou vela.
+final > > O seu é três ou quatro cilindros?
+@injecao-piscando|LUZ DA INJEÇÃO|FIXA OU PISCANDO?|Piscando indica falha de combustão que pode danificar o catalisador. Reduza e procure ajuda.|injecaoeletronica painel
+painel luz=injecao pisca=1 > > Essa luz fixa é uma coisa. Piscando, é outra bem pior.
+painel luz=injecao > ACESA E FIXA > Fixa, a central achou um defeito. Marca uma oficina logo.
+painel luz=injecao pisca=1 > PISCANDO > Piscando, algum cilindro tá falhando agora.
+cilindro fase=compressao falha=1 > NÃO QUEIMOU > O combustível entra, não queima e vai embora cru pro escapamento.
+catalisador estado=derrete > QUEIMA NO CATALISADOR > Ele queima no catalisador, que pode derreter.
+carro lento=1 cor=prata > ALIVIE O PÉ > Tira o pé, evita acelerar e procura ajuda o quanto antes.
+final > > Salva, porque quase ninguém explica isso.
+@tirar-catalisador|SEM CATALISADOR|DÁ POTÊNCIA?|Remover o catalisador é irregular, aumenta a poluição e pode acender a luz da injeção.|catalisador escapamento
+escape > > Falaram pra você tirar o catalisador pra ganhar potência? Calma.
+catalisador estado=bom > O QUE ELE FAZ > Ele tem uma colmeia com metais nobres, que transformam gás tóxico em gás menos nocivo.
+catalisador estado=oco > SEM ELE > Tirou, a fumaça sai direto. Cheiro forte, mais barulho e mais veneno no ar.
+painel luz=injecao > LUZ ACESA > O sensor percebe, e a luz da injeção pode acender.
+compara a=0.94 b=1 la=COM lb=SEM > GANHO PEQUENO > Num carro original, o ganho costuma ser tão pequeno que você nem sente.
+mecanico > É IRREGULAR > E rodar sem ele é irregular e pode dar multa.
+final > > Já te ofereceram isso? Conta aí.
+@gasolina-ou-etanol|GASOLINA OU ETANOL|A CONTA CERTA|Divida o preço do etanol pelo da gasolina. A regra dos 70% é uma média: o ideal é medir no seu carro.|combustivel economia
+tanque nivel=0.6 bico=1 > > Uma conta de cinco segundos diz qual combustível vale a pena.
+cilindro fase=explosao > ETANOL RENDE MENOS > O etanol tem menos energia por litro. O motor precisa queimar mais.
+compara a=0.7 b=1 la=ETANOL lb=GASOLINA > CERCA DE 70% > Na média, ele rende uns setenta por cento da gasolina.
+numeros texto=ETANOL_÷_GASOLINA > A CONTA > Então divide o preço do etanol pelo preço da gasolina.
+numeros texto=ATÉ_0,70_=_ETANOL > DEU ATÉ 0,70 > Deu até zero vírgula sete, vai de etanol. Passou disso, gasolina.
+carro cor=verde > TESTE NO SEU > Cada carro tem seu número. Mede o seu com um tanque cheio de cada.
+final > > Quanto tá o etanol na sua cidade?
+@bateria-chupeta|CHUPETA NA BATERIA|A ORDEM CERTA|Vermelho no positivo, preto por último no metal, longe da bateria. Em híbridos e elétricos, siga o manual.|bateria chupeta
+bateria modo=chupeta passo=0 > > Fazer chupeta na ordem errada pode soltar faísca perto da bateria.
+bateria modo=chupeta passo=1 > 1. POSITIVO DA FRACA > Primeiro, o cabo vermelho no positivo da bateria fraca.
+bateria modo=chupeta passo=2 > 2. POSITIVO DA BOA > A outra ponta vermelha no positivo da bateria boa.
+bateria modo=chupeta passo=3 > 3. NEGATIVO DA BOA > Depois, o cabo preto no negativo da bateria boa.
+bateria modo=chupeta passo=4 > 4. METAL DO MOTOR > E a última ponta preta numa parte de metal do motor parado, longe da bateria.
+carro cor=azul para=1 > LIGUE O CARRO BOM > Liga o carro bom, espera um pouco e tenta o outro. Pra tirar, faz o caminho contrário.
+final > > Salva agora. Na hora do aperto você não vai lembrar.
+@roda-grande|RODA GRANDE|O QUE MUDA?|Trocar o aro exige manter o diâmetro total. Fora disso raspa e altera o velocímetro.|rodas aro
+carro rodagrande=1 cor=preto > > Colocou uma roda bem maior? O carro mudou mais do que você imagina.
+pneu pressao=1 perfil=0.5 > MENOS BORRACHA > Com roda grande, sobra menos borracha pra amortecer.
+suspensao tipo=normal lombada=1 bate=1 > BURACO DÓI MAIS > No buraco, a pancada vai direto pra roda e pra suspensão.
+carro rodagrande=1 cor=preto > PODE RASPAR > Se o conjunto ficar maior, raspa quando você vira.
+painel > VELOCÍMETRO ERRADO > E o velocímetro passa a mostrar menos do que você anda.
+mecanico > MESMO DIÂMETRO > O segredo é aumentar o aro e baixar o pneu, mantendo a altura total.
+final > > Qual aro você usa?
+@oleo-vencido|ÓLEO VENCIDO|VIROU BORRA|Troque no prazo do manual, em km ou em tempo, o que vencer primeiro.|trocadeoleo motor
+oleo borra=1 nivel=0.8 > > Isso aqui é o que o óleo vira quando você esquece de trocar.
+oleo nivel=1 > ÓLEO NOVO > Novo, ele corre fácil, limpa e protege.
+oleo borra=1 nivel=0.8 > VIRA BORRA > Velho, ele engrossa, junta sujeira e vira uma pasta.
+oleo borra=1 nivel=0.5 entope=1 > CANAL ENTUPIDO > Essa pasta entope os canais, e a parte de cima do motor fica seca.
+cilindro fase=ciclo alerta=1 > DESGASTE > Sem óleo, as peças se comem.
+compara a=0.08 b=1 la=TROCA lb=MOTOR > TROCAR É BARATO > Troca no prazo do manual, por quilômetro ou por tempo. E troca o filtro junto.
+final > > Você lembra quando trocou o seu?
+@abs|ABS POR DENTRO|PISE FUNDO|O ABS evita o travamento das rodas. Pise firme e mantenha: a vibração no pedal é normal.|abs freio
+carro freada=1 cor=vermelho > > O pedal do freio tremeu na emergência? Não solta. Ele tá te ajudando.
+freio aperta=1 trava=1 > RODA TRAVADA > Sem ABS, a roda trava, o pneu arrasta e o carro não obedece o volante.
+freio abs=1 > SOLTA E APERTA > O ABS percebe isso e solta e aperta o freio várias vezes por segundo.
+curva rastro=1 > VOCÊ DESVIA > A roda continua girando, e você consegue desviar.
+freio abs=1 > TREMER É NORMAL > Aquela tremida no pedal é ele trabalhando.
+carro freada=1 cor=vermelho > PISE E SEGURE > Então pisa fundo, segura e desvia. Não fica bombeando.
+final > > Ensina isso pra quem acabou de tirar carteira.
+@motor-frio|ACELERAR FRIO|ERRO DE TODO DIA|Não precisa esperar vários minutos parado: saia devagar e evite giro alto até aquecer.|motor partida
+carro para=1 cor=azul fumaca=1 > > Ligou o carro e já acelerou? Esse é o pior momento do motor.
+oleo nivel=1 frio=1 > ÓLEO LÁ EMBAIXO > Parado a noite toda, o óleo desceu. Ele leva um instante pra subir de novo.
+cilindro fase=ciclo alerta=1 > PEÇAS SEM PROTEÇÃO > Se você acelera agora, as peças trabalham com pouca proteção.
+oleo nivel=1 > ESPERE UM POUCO > Liga, coloca o cinto e deixa a pressão subir.
+carro lento=1 cor=azul > SAIA DEVAGAR > Não precisa ficar dez minutos parado. Sai andando, só que leve.
+painel > GIRO BAIXO > Giro alto, só depois que o motor esquentar.
+final > > Você espera ou já sai rasgando?
+@completar-tanque|PASSOU DO CLIQUE|PARE DE ENCHER|Encher além do desligamento automático pode encharcar o cânister, que recolhe os vapores do tanque.|posto combustivel
+tanque nivel=0.95 bico=1 > > O frentista perguntou se pode completar depois do clique? Fala que não.
+tanque nivel=0.85 bico=1 > ESPAÇO PARA O VAPOR > O tanque precisa de um espaço vazio, porque o combustível solta vapor.
+tanque nivel=0.85 canister=1 > O CÂNISTER > Esse vapor vai pra um filtro de carvão, o cânister.
+tanque nivel=1 canister=1 molha=1 > ENCHARCOU > Se você passa do clique, pode entrar líquido onde só devia ter vapor.
+painel luz=injecao > CHEIRO E LUZ ACESA > Aí vem cheiro de combustível, carro falhando e luz acesa.
+moedas > PEÇA CARA > Tudo isso por causa de um litro a mais.
+final > > Manda pra quem sempre pede pra completar.
+@volante-tremendo|VOLANTE TREMENDO|O QUE É?|Tremer em uma faixa de velocidade sugere balanceamento; tremer ao frear sugere disco de freio.|balanceamento suspensao
+direcao treme=1 > > Seu volante treme? O momento em que ele treme entrega o defeito.
+pneu pressao=1 peso=1 > PESO DESIGUAL > Treme numa certa velocidade e depois passa? Costuma ser balanceamento.
+pneu pressao=1 peso=1 > BALANCEAMENTO > A roda tem um lado mais pesado. Um pesinho de metal resolve.
+freio aperta=1 torto=1 > SÓ QUANDO FREIA > Treme só quando você freia? Aí o suspeito é o disco irregular.
+direcao treme=1 > TREME SEMPRE > Treme o tempo todo, ou faz barulho? Pode ser folga na direção ou na suspensão.
+mecanico > NÃO DEIXE PASSAR > Nesse caso não espera. Leva pra ver.
+final > > O seu treme quando? Comenta aqui.
+@levantar-carro|LEVANTOU NO CALÇO|OLHA O RISCO|Calço improvisado muda o ângulo das peças e o centro de gravidade.|suspensao offroad
+carro alto=1 cor=verde > > Ergueu o carro só com calço? Ficou alto, mas ficou perigoso.
+suspensao tipo=calco > O CALÇO > O calço empurra o carro pra cima, só que o resto continua igual.
+suspensao tipo=calco lombada=1 bate=1 > ESTICADA > A suspensão fica esticada, e o amortecedor bate no outro limite.
+direcao treme=1 > ÂNGULO FORÇADO > As juntas trabalham tortas. Começa o estalo na curva.
+carro alto=1 inclina=1 cor=verde frente=1 > TOMBA MAIS FÁCIL > E com o peso lá em cima, ele inclina muito mais.
+mecanico > KIT COMPLETO > Quer levantar? Kit completo, alinhamento e documento regularizado.
+final > > Prefere carro alto ou baixo?
+@estacionar-no-p|CÂMBIO AUTOMÁTICO|O ERRO DO P|Freio de pé, freio de mão, solte o freio para o carro assentar e só então coloque em P.|cambioautomatico dicas
+ladeira cor=prata > > Você para na ladeira e só coloca no P? O carro inteiro tá pendurado num pino.
+cambio pino=1 > O PINO DO P > O P encaixa uma trava pequena numa engrenagem dentro do câmbio.
+cambio pino=1 alerta=1 > TODO O PESO > Sem o freio de mão, todo o peso fica forçando essa trava.
+ladeira cor=prata treme=1 > O TRANCO > Por isso dá aquele tranco quando você tira do P.
+ladeira cor=prata freiomao=1 > A ORDEM CERTA > Pisa no freio, puxa o freio de mão, solta o pedal devagar e só então coloca no P.
+cambio pino=1 > PINO ALIVIADO > Agora quem segura é o freio, e a trava fica livre.
+final > > Salva e ensina quem divide o carro com você.
+@vela-gasta|VELA GASTA|BEBE MAIS|Vela gasta falha, aumenta o consumo e força a bobina. Troque no prazo do manual.|vela consumo
+vela gasta=1 > > Uma peça do tamanho do seu dedo pode estar fazendo seu carro beber mais.
+vela gasta=0 > A FAÍSCA > A vela solta uma faísca que acende a mistura no motor.
+vela gasta=1 > PONTA GASTA > Com o tempo, a ponta gasta e o espaço aumenta. A faísca fica fraca.
+cilindro fase=compressao falha=1 > FALHA > A mistura não queima direito. O carro engasga e gasta mais.
+vela gasta=1 > BOBINA FORÇADA > E a bobina trabalha dobrado pra fazer a faísca pular.
+mecanico > TROQUE NO PRAZO > Cada vela tem uma duração. O prazo tá no manual.
+final > > Seu carro tá engasgando? Comenta o modelo.
+@idade-do-pneu|PNEU TEM IDADE|VEJA O SEU|Os 4 últimos números do código DOT são a semana e o ano de fabricação.|pneu seguranca
+pneu pressao=1 lateral=1 > > Tem um número no seu pneu que mostra quando ele nasceu.
+pneu pressao=1 lateral=1 > CÓDIGO DOT > Procura a sigla DOT na lateral e olha os quatro últimos números.
+numeros texto=DOT_..._3524 > SEMANA E ANO > Trinta e cinco, vinte e quatro quer dizer semana trinta e cinco de dois mil e vinte e quatro.
+pneu pressao=1 rachado=1 lateral=1 > BORRACHA RESSECA > A borracha envelhece mesmo parada. Ela endurece e racha.
+distancia fase=parou la=NOVO lb=VELHO > AGARRA MENOS > Pneu velho pode ter sulco alto e mesmo assim agarrar menos.
+mecanico > OLHE O ESTEPE > Confere também o estepe e o pneu que te venderem como novo.
+final > > Vai lá olhar e comenta o número do seu.
+@filtro-de-ar|FILTRO DE AR|O MOTOR SUFOCA|Filtro saturado reduz a passagem de ar. Em estrada de terra, confira antes.|filtrodear manutencao
+filtro sujo=1 > > Seu motor pode estar respirando por um pano sujo.
+filtro sujo=0 > SEGURA A POEIRA > O filtro deixa o ar passar e segura a poeira.
+filtro sujo=1 > ENTUPIDO > Quando enche, passa menos ar. O carro perde força.
+cilindro fase=admissao alerta=1 sujo=1 > SEM FILTRO É PIOR > E rodar sem filtro é pior. A poeira entra e lixa o motor por dentro.
+compara a=0.05 b=1 la=FILTRO lb=MOTOR > PEÇA BARATA > É uma das peças mais baratas do carro.
+carro terra=1 cor=branco > ESTRADA DE TERRA > Anda muito na terra? Troca antes do prazo.
+final > > Quando foi a última vez que você olhou o seu?
+@remap|REMAP NO MOTOR|VALE O RISCO?|Remap sério respeita os limites do motor. Feito sem medição, pode quebrar pistão e câmbio.|remap turbo
+carro cor=laranja rapido=1 > > Com um computador, dá pra aumentar a força do seu carro em minutos. E quebrar também.
+painel giro=1 > O MAPA > A central decide quanto combustível entra e a hora da faísca.
+cilindro fase=explosao forte=1 > MAIS PRESSÃO > O remap muda isso. No turbo, aumenta a pressão e a explosão fica mais forte.
+cilindro fase=explosao forte=1 alerta=1 > PASSOU DO LIMITE > Se passar do limite, o pistão recebe a pancada na hora errada.
+embreagem aperta=0.3 calor=1 > O RESTO SOFRE > E a embreagem e o câmbio recebem uma força pra qual não foram feitos.
+mecanico > COM MEDIÇÃO > Só com profissional que mede tudo, e com a manutenção em dia.
+final > > Você faria no seu?
+@amortecedor-vencido|AMORTECEDOR GASTO|O CARRO AVISA|Amortecedor gasto aumenta a distância de frenagem e faz o carro balançar mais.|amortecedor suspensao
+carro pula=1 cor=prata > > Se o carro continua balançando depois da lombada, presta atenção.
+suspensao tipo=normal lombada=1 > A MOLA PULA > A mola absorve o buraco, mas sozinha ela fica pulando.
+suspensao tipo=normal > O AMORTECEDOR SEGURA > O amortecedor segura esse pulo e mantém a roda no chão.
+suspensao tipo=gasto lombada=1 > SEM FORÇA > Gasto, ele não segura mais. A roda quica e perde contato.
+distancia fase=parou la=BOM lb=GASTO > FREIA MAIS LONGE > Roda no ar não freia. Você para mais longe.
+mecanico > VAZANDO ÓLEO? > Tem óleo escorrendo, ou o pneu gasta em ondas? Manda conferir.
+final > > Manda pra quem tá com o carro virando barco.
+@airbag|AIRBAG POR DENTRO|PISCOU, ABRIU|O airbag complementa o cinto. Mantenha pelo menos 25 cm entre o peito e o volante.|airbag seguranca
+airbag abre=1 > > O airbag abre mais rápido do que um piscar de olhos.
+airbag abre=0 > O SENSOR > Na batida, um sensor percebe a parada brusca e manda o sinal.
+airbag abre=1 > ENCHE DE GÁS > Uma carga produz gás e enche a bolsa em cerca de trinta milésimos de segundo.
+airbag abre=1 murcha=1 > E JÁ MURCHA > Logo depois ela murcha, pra amortecer seu corpo.
+airbag abre=0 distancia=1 > 25 CM DE DISTÂNCIA > Por isso, fica a pelo menos vinte e cinco centímetros do volante.
+carro cor=branco > CINTO SEMPRE > E sem cinto ele não te protege direito. Pode até machucar.
+final > > Confere agora a sua distância do volante.
+@carro-puxando|CARRO PUXANDO|PRO LADO|Comece pela calibragem; depois alinhamento, pneus e freios.|alinhamento direcao
+carro puxa=1 cor=azul > > Você solta o volante e o carro vai sozinho pro lado?
+pneu pressao=0.4 > 1. CALIBRAGEM > Começa pelo mais barato. Um pneu mais murcho já puxa o carro.
+direcao torto=1 > 2. ALINHAMENTO > Tá calibrado? Então pode ser o alinhamento. As rodas apontam pra lados diferentes.
+pneu pressao=1 gasto=1 > COME O PNEU > Além de puxar, isso come o pneu por um lado só.
+freio aperta=1 calor=1 > 3. FREIO PRESO > Puxa só quando freia? Pode ser uma pinça presa.
+mecanico > DEPOIS DO BURACO > Pegou um buraco forte? Confere o alinhamento.
+final > > O seu puxa pra direita ou pra esquerda?
+@luz-da-bateria|LUZ DA BATERIA|NÃO É A BATERIA?|Com a luz da bateria acesa rodando, o sistema de carga pode ter falhado e o carro vai apagar.|alternador bateria
+painel luz=bateria > > Essa luz acendeu com o carro andando? O problema pode não ser a bateria.
+bateria modo=carga > O ALTERNADOR > Com o motor ligado, quem gera energia é o alternador, girado por uma correia.
+bateria modo=falha > PAROU DE CARREGAR > Se ele falha, ou a correia arrebenta, o carro passa a gastar só a bateria.
+painel luz=bateria apaga=1 > VAI APAGAR > Ela vai descarregando, e em pouco tempo o carro apaga.
+carro lento=1 noite=1 cor=prata > DESLIGUE O QUE DER > Desliga som e ar, e vai pra um lugar seguro ou uma oficina perto.
+mecanico > TESTE OS DOIS > Antes de comprar bateria nova, pede pra testar o alternador.
+final > > Já trocou bateria à toa? Conta aí.
+@cambio-arranhando|MARCHA ARRANHANDO|O QUE É?|O sincronizador iguala a rotação antes do engate. Pise até o fundo e não force a alavanca.|cambio cambiomanual
+cambio arranha=1 > > Esse barulho de marcha arranhando é metal raspando em metal.
+cambio marcha=1 > GIROS DIFERENTES > Dentro do câmbio, as engrenagens giram em velocidades diferentes.
+cambio sinc=1 > O SINCRONIZADOR > Antes do engate, esse anel encosta e iguala as duas. É o sincronizador.
+cambio arranha=1 > ANEL GASTO > Se ele gasta, ou se você não pisa até o fundo, os dentes se batem.
+embreagem aperta=1 > PISE ATÉ O FUNDO > Pisa no pedal até o fim e troca sem pressa.
+mecanico > ARRANHA SEMPRE? > Se arranha sempre na mesma marcha, leva antes de quebrar o dente.
+final > > Qual marcha do seu arranha? Comenta.
+@carro-parado|CARRO PARADO|TAMBÉM ESTRAGA|Se for ficar semanas sem usar, calibre, cuide da bateria e rode de vez em quando.|manutencao garagem
+carro para=1 garagem=1 cor=vermelho > > Deixou o carro semanas na garagem? Ele tá estragando parado.
+bateria modo=fraca > BATERIA DESCARREGA > Mesmo desligado, alarme e central puxam energia. A bateria vai acabando.
+pneu pressao=0.5 > PNEU DEFORMA > O pneu perde ar e fica amassado no mesmo ponto.
+tanque nivel=0.4 sujeira=1 > COMBUSTÍVEL VELHO > O combustível envelhece e pode deixar resíduos.
+freio aperta=1 ferrugem=1 > DISCO ENFERRUJA > E o disco de freio cria ferrugem.
+carro cor=vermelho > RODE UM POUCO > Uma vez por semana, dá uma volta de uns vinte minutos, até o motor esquentar.
+final > > Quantos dias o seu fica parado?
+@vidro-ou-ar|VIDRO OU AR|QUEM GASTA MAIS?|Em baixa velocidade o vidro aberto costuma gastar menos; na estrada, o arrasto do ar pesa.|economia arcondicionado
+carro cor=branco vidro=1 > > Vidro aberto ou ar ligado. Qual gasta mais? Depende da velocidade.
+cabine frio=1 > O AR USA O MOTOR > O ar condicionado usa um compressor que tira força do motor.
+carro lento=1 vidro=1 cor=branco > NA CIDADE > Na cidade, devagar, abrir o vidro costuma gastar menos.
+carro vento=1 vidro=1 rapido=1 cor=branco > NA ESTRADA > Na estrada, o vento entra e segura o carro, como um paraquedas.
+carro vento=1 rapido=1 cor=branco > VIDRO FECHADO > Aí, fechar tudo e ligar o ar costuma valer mais a pena.
+cabine frio=1 > CONFORTO > E no calor forte, dirigir com conforto também é segurança.
+final > > Você é do time vidro ou do time ar?
+@freio-chiando|FREIO CHIANDO|O QUE ELE AVISA|Muitas pastilhas têm um alerta sonoro de desgaste. Som de ferro pede oficina imediatamente.|freio pastilha
+freio aperta=1 gasto=1 > > Esse chiado no freio não é charme. É um aviso.
+freio aperta=0.6 gasto=1 > O AVISO > Muitas pastilhas têm uma lâmina que encosta no disco quando tá acabando. Ela chia de propósito.
+freio aperta=1 gasto=1 faisca=1 > BARULHO DE FERRO > Se virou barulho de ferro, a pastilha acabou. Agora é metal comendo o disco.
+compara a=0.25 b=1 la=PASTILHA lb=COM_DISCO > A CONTA CRESCE > Antes era só a pastilha. Agora é a pastilha e o disco.
+freio aperta=1 > PODE SER UMIDADE > Chiou só de manhã e parou? Pode ser só umidade.
+mecanico > CHIOU SEMPRE, OLHE > Continuou, manda olhar logo. Freio não espera.
+final > > Marca aquele amigo que chega apitando.
+@direcao-no-batente|VOLANTE NO FIM|NÃO SEGURE|Evite manter o volante forçado no fim do curso: o sistema trabalha no máximo.|direcao manobra
+direcao batente=1 > > Você vira o volante até o fim e fica segurando? Escuta esse barulho.
+direcao reto=1 gira=1 > A CAIXA DE DIREÇÃO > O volante gira um pinhão, que empurra essa barra e vira as rodas.
+direcao batente=1 > FIM DO CURSO > Chegou no fim, a barra para. Mas a assistência continua fazendo força.
+direcao batente=1 quente=1 > NO MÁXIMO > Na hidráulica, a pressão vai no talo. Na elétrica, o motor esquenta.
+direcao reto=1 > ALIVIE UM DEDO > Chegou no batente, volta um pouquinho. Só isso já alivia.
+carro lento=1 cor=azul > RODE AO VIRAR > E evita virar com o carro totalmente parado. Deixa ele andar um pouco.
+final > > Você fazia isso na baliza? Seja sincero.
+@mao-no-cambio|MÃO NO CÂMBIO|HÁBITO COMUM|O peso da mão na alavanca chega às peças internas. Troque a marcha e volte a mão para o volante.|cambiomanual dicas
+cambio marcha=1 > > Você dirige com a mão descansando no câmbio? Tem uma peça sentindo esse peso.
+cambio sinc=1 > ANEL SELETOR > Dentro do câmbio, a alavanca move um anel que escolhe a marcha.
+cambio marcha=1 > ENCOSTA SEM PARAR > Esse anel gira rápido. Com o peso da mão, a peça que move ele fica encostando.
+cambio arranha=1 > GASTA AOS POUCOS > É pouco, mas todo dia, o atrito pode gastar antes da hora.
+direcao reto=1 > MÃOS NO VOLANTE > E tem algo pior. Com uma mão só, você demora mais pra desviar.
+carro cor=azul > TROCOU, VOLTOU > Trocou a marcha, volta a mão pro volante.
+final > > Seja sincero. Sua mão tá onde agora?
+@comprar-usado|COMPRAR USADO|OLHE ISTO ANTES|Uma avaliação antes da compra custa pouco perto de um motor. Consulte também o histórico do veículo.|carrousado dicas
+carro para=1 cor=azul > > Antes de comprar um carro usado, olha essas cinco coisas.
+carro para=1 fumaca=1 cor=azul > 1. PARTIDA A FRIO > Um. Pede pra ligar com o motor frio. Fumaça azul é sinal de óleo queimando.
+oleo borra=1 nivel=0.6 > 2. TAMPA DO ÓLEO > Dois. Abre a tampa do óleo. Borra preta é sinal de falta de troca.
+pneu pressao=1 gasto=1 > 3. PNEUS > Três. Pneu gasto só de um lado pode ser suspensão torta.
+painel luz=injecao > 4. LUZES DO PAINEL > Quatro. Na chave, as luzes têm que acender e depois apagar.
+mecanico > 5. SEU MECÂNICO > Cinco. Leva num mecânico seu, nunca no do vendedor.
+final > > Salva pra usar no dia da compra.

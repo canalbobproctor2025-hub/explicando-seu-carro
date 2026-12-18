@@ -7,7 +7,7 @@ import {CameraViva, Cena, COR, FPS, H, Luzes, W, clamp, pulo, ruido} from './kit
 import {TITULOS, cenaEm} from './cenas01';
 import {LEG} from './legenda01';
 import {Carro, Estrada} from './carro';
-import {Distribuicao} from './motor';
+import {Capa, LOTES, Props, Reel, quadros} from './lote';
 const {fontFamily} = loadFont('normal', {weights: ['800', '900'], subsets: ['latin', 'latin-ext']});
 
 const Palco: React.FC<{c: Cena; t: number; w?: number; h?: number}> = ({c, t, w = W, h = H}) => {
@@ -38,5 +38,6 @@ const Perfil: React.FC = () => <AbsoluteFill style={{background: 'radial-gradien
   <AbsoluteFill style={{background: 'linear-gradient(#ffd23d,#ffb800)', clipPath: 'polygon(0 0, 57% 0, 49% 100%, 0 100%)'}} />
   <MeioCarro corte="polygon(0 0, 57% 0, 49% 100%, 0 100%)" /><MeioCarro raio corte="polygon(57% 0, 100% 0, 100% 100%, 49% 100%)" />
   <svg width={1080} height={1080} style={{position: 'absolute'}}><line x1={615.6} y1={0} x2={529.2} y2={1080} stroke="#fff" strokeWidth={12} /></svg></AbsoluteFill>;
-const Root: React.FC = () => <><Composition id="Reel01" component={Reel01} durationInFrames={1510} fps={FPS} width={W} height={H} /><Still id="Capa01" component={Capa01} width={W} height={H} /><Still id="Perfil" component={Perfil} width={1080} height={1080} /></>;
+const ReelLote: React.FC<Props> = (p) => <Reel {...p} fonte={fontFamily} />; const CapaLote: React.FC<Props> = (p) => <Capa {...p} fonte={fontFamily} />;
+const Root: React.FC = () => <><Composition id="Lote" component={ReelLote} defaultProps={{lote: 'lote02', n: 1}} durationInFrames={900} fps={FPS} width={W} height={H} calculateMetadata={({props}) => ({durationInFrames: quadros(props)})} /><Still id="CapaLote" component={CapaLote} width={W} height={H} defaultProps={{lote: 'lote02', n: 1}} /><Composition id="Reel01" component={Reel01} durationInFrames={1510} fps={FPS} width={W} height={H} /><Still id="Capa01" component={Capa01} width={W} height={H} /><Still id="Perfil" component={Perfil} width={1080} height={1080} /></>;
 registerRoot(Root);

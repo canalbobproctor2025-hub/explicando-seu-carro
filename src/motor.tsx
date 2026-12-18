@@ -15,7 +15,7 @@ const ciclo = (th: number) => ((th % (4 * Math.PI)) + 4 * Math.PI) % (4 * Math.P
 export const liftAdm = (th: number) => { const a = ciclo(th); return a < Math.PI ? LIFT * Math.sin(a) ** 2 : 0; };
 export const liftEsc = (th: number) => { const a = ciclo(th); return a > 3 * Math.PI ? LIFT * Math.sin(a) ** 2 : 0; };
 
-const engrenagem = (r: number, dentes: number, esp: number) => {
+export const engrenagem = (r: number, dentes: number, esp: number) => {
   const s = new THREE.Shape(); const n = dentes * 4;
   for (let i = 0; i <= n; i++) { const a = (i / n) * Math.PI * 2, q = i % 4 < 2 ? r : r - 0.055; i ? s.lineTo(Math.cos(a) * q, Math.sin(a) * q) : s.moveTo(q, 0); }
   if (r > 0.6) for (let i = 0; i < 5; i++) {

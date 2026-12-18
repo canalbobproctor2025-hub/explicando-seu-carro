@@ -20,12 +20,15 @@ const Roda: React.FC<{p: [number, number, number]; ang: number}> = ({p, ang}) =>
   {[0, 1, 2, 3, 4].map((i) => <Caixa key={i} s={[0.07, 0.27, 0.39]} p={[Math.sin(i * 1.2566) * 0.15, Math.cos(i * 1.2566) * 0.15, 0]} rot={[0, 0, -i * 1.2566]} c="#3a4250" m={0.4} />)}
   <Cil ra={0.07} h={0.4} eixo="z" c="#e8edf4" m={0.7} /></group>;
 
-export const Carro: React.FC<{cor?: string; ang?: number; raioX?: number; farol?: number; capo?: number; th?: number; rompe?: number; motor?: boolean; balanco?: number}> =
-  ({cor = '#e23b2e', ang = 0, raioX = 0, farol = 0.4, capo = 0, th = 0, rompe = 0, motor, balanco = 0}) => {
+export const Carro: React.FC<{cor?: string; ang?: number; raioX?: number; farol?: number; capo?: number; th?: number; rompe?: number; motor?: boolean; balanco?: number; altura?: number; pitch?: number; rolagem?: number; cambagem?: number; rodaEsc?: number; sobeRodas?: [number, number]; vidroAberto?: boolean; esterco?: number}> =
+  ({cor = '#e23b2e', ang = 0, raioX = 0, farol = 0.4, capo = 0, th = 0, rompe = 0, motor, balanco = 0, altura = 0, pitch = 0, rolagem = 0, cambagem = 0, rodaEsc = 1, sobeRodas = [0, 0], vidroAberto, esterco = 0}) => {
     const o = raioX > 0.01 ? 1 - raioX * 0.52 : undefined; const z = LARG / 2;
-    return <group position={[0, balanco, 0]}>
+    const yr = RODA * rodaEsc;
+    return <group>
+      {[1, -1].map((s) => [[XF, sobeRodas[0], esterco], [XT, sobeRodas[1], 0]].map(([x, y, e], i) => <group key={`${s}${i}`} position={[x, yr + y, s * 0.82]} rotation={[-s * cambagem, e, 0]} scale={[rodaEsc, rodaEsc, 1]}><Roda p={[0, 0, 0]} ang={ang} /></group>))}
+      <group position={[0, balanco + altura, 0]} rotation={[rolagem, 0, pitch]}>
       <mesh geometry={gCorpo} castShadow receiveShadow><Mat c={cor} m={0.15} r={0.28} o={o} /></mesh>
-      <mesh geometry={gVidro} castShadow><Mat c="#16263a" m={0.3} r={0.12} o={o ?? 1} /></mesh>
+      <mesh geometry={gVidro} castShadow><Mat c="#16263a" m={0.3} r={0.12} o={vidroAberto ? 0.28 : o ?? 1} /></mesh>
       <mesh geometry={gTeto} castShadow><Mat c={cor} m={0.15} r={0.28} o={o} /></mesh>
       {[1, -1].map((s) => <group key={s}>
         {[[0.82, 1.66, -0.84], [-0.5, 1.7, 0], [-1.98, 1.6, 0.6]].map(([x, y, r], i) => <Caixa key={i} s={[0.1, 0.86, 0.04]} p={[x, y, s * (z - 0.13)]} rot={[0, 0, -r]} c={cor} o={o} r={0.3} />)}
@@ -34,18 +37,17 @@ export const Carro: React.FC<{cor?: string; ang?: number; raioX?: number; farol?
         <Caixa s={[0.2, 0.17, 0.2]} p={[0.95, 1.42, s * (z + 0.1)]} c={cor} o={o} />
         <Bola ra={0.2} esc={[0.5, 0.7, 1.2]} p={[2.5, 0.95, s * 0.66]} c="#fff6d8" e="#ffe9a0" ei={farol * 2.2} r={0.2} />
         <Caixa s={[0.06, 0.26, 0.3]} p={[-2.56, 1.08, s * 0.7]} c="#b3120c" e="#ff2a1a" ei={0.5} />
-        <Roda p={[XF, 0.46, s * 0.82]} ang={ang} /><Roda p={[XT, 0.46, s * 0.82]} ang={ang} />
       </group>)}
       <Caixa s={[0.06, 0.2, 0.9]} p={[2.66, 0.72, 0]} c="#161a21" o={o} /><Caixa s={[0.06, 0.16, 0.5]} p={[2.69, 0.5, 0]} c="#f2f4f7" />
       {capo > 0 && <group position={[1.12, 1.36, 0]} rotation={[0, 0, capo]}><Caixa s={[1.35, 0.06, 1.62]} p={[0.68, 0, 0]} c={cor} r={0.28} /></group>}
       {motor && <group position={[1.62, 0.62, 0.15]} scale={0.155}>
         <Caixa s={[3.4, 4.6, 3.6]} p={[0, 2.2, -2.4]} c="#7f8b9b" m={0.5} r={0.4} /><Caixa s={[3.7, 1.0, 3.8]} p={[0, 5, -2.4]} c="#3b4452" m={0.3} />
         <Distribuicao th={th} rompe={rompe} z={0} brilho={0.6} /></group>}
-    </group>;
+    </group></group>;
   };
 
-export const Estrada: React.FC<{x: number; cor?: string}> = ({x}) => <group>
-  <Caixa s={[120, 0.1, 5.4]} p={[0, -0.05, 0]} c="#4a5361" r={0.95} sombra={false} /><Caixa s={[120, 0.08, 90]} p={[0, -0.1, 0]} c="#6db35a" r={1} sombra={false} />
+export const Estrada: React.FC<{x: number; terra?: boolean}> = ({x, terra}) => <group>
+  <Caixa s={[120, 0.1, 5.4]} p={[0, -0.05, 0]} c={terra ? "#b98550" : "#4a5361"} r={0.95} sombra={false} /><Caixa s={[120, 0.08, 90]} p={[0, -0.1, 0]} c="#6db35a" r={1} sombra={false} />
   {Array.from({length: 26}, (_, i) => <Caixa key={i} s={[1.4, 0.02, 0.14]} p={[((i * 3 - x) % 78 + 78) % 78 - 39, 0.01, -1.6]} c="#f3f5f8" sombra={false} />)}
   <Caixa s={[120, 0.02, 0.12]} p={[0, 0.01, 2.4]} c="#f3f5f8" sombra={false} />
   {Array.from({length: 22}, (_, i) => { const px = ((i * 4.1 - x) % 90 + 90) % 90 - 45, pz = -5 - (i * 7 % 5) * 1.7, h = 1 + (i * 3 % 4) * 0.22;
