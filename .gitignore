@@ -9,3 +9,6 @@ __pycache__/
 *.mp3
 *.wav
 roteiro_*.txt
+reel_*.mp4
+capa_*.png
+audio/
